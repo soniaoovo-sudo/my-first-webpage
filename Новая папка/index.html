@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Жалковский фембой</title>
+  <style>
+    body {
+      background-color: yellow; /* начальный фон */
+      font-family: Arial, sans-serif; /* шрифт */
+      text-align: center; /* выравнивание текста по центру */
+      padding-top: 50px;
+    }
+    h1 {
+      color: #ff6600; /* оранжевый заголовок */
+    }
+    p {
+      color: rgb(212, 59, 205); /* фиолетовый текст */
+      font-size: 20px;
+    }
+    button {
+      font-size: 18px;
+      margin: 10px;
+      padding: 10px 20px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Hello, bitches!</h1>
+  <p>This is my first webpage yo.</p>
+
+  <!-- кнопка смены фона -->
+  <button onclick="toggleBg()">Сменить фон 🖌️</button>
+
+  <!-- интерактивная кнопка с алертом -->
+  <button onclick="sayHello()">Нажмешь меня 🫃 ?</button>
+
+  <script>
+    // Функция для смены фона
+    let isYellow = true; // текущий цвет
+    function toggleBg() {
+      if (isYellow) {
+        document.body.style.backgroundColor = "blue"; // синий
+      } else {
+        document.body.style.backgroundColor = "yellow"; // жёлтый
+      }
+      isYellow = !isYellow; // переключаем флаг
+    }
+
+    // Функция для кнопки с алертом
+    function sayHello() {
+      alert("Привет! Жалковский фембой...");
+    }
+  </script>
+</body>
+</html>
